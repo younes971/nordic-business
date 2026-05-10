@@ -1,0 +1,267 @@
+/*
+Theme Name: Nordic Business
+Author: Your Name
+Description: Custom WordPress theme for a small business website.
+Version: 1.0
+*/
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.site-header {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+/* varmistetaan että tekstit on valkoisia */
+.site-header h1,
+.site-header p,
+.site-header a {
+    color: white !important;
+}
+
+main {
+    padding: 60px 0;
+    text-align: center;
+}
+
+main h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.site-footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 60px;
+}
+
+.main-navigation {
+    margin-top: 25px;
+}
+
+.main-navigation ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-navigation li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.main-navigation a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: opacity 0.3s;
+}
+
+.main-navigation a:hover {
+    opacity: 0.7;
+}
+
+.hero {
+    background: #0f172a;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #3b82f6;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #2563eb;
+}
+
+.intro {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.services {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.contact-box {
+    background: #f3f4f6;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #3b82f6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+.hero {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #3b82f6;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #2563eb;
+}
+
+.site-logo {
+    width: 80px !important;
+    height: auto !important;
+    background: white;
+    padding: 8px;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+a {
+    color: white !important;
+}
+
+.site-header a,
+.site-header a:visited {
+    color: white !important;
+}
+
+.site-content ul {
+    max-width: 600px;
+    margin: 0 auto;
+    padding-left: 20px;
+    text-align: left;
+}
+
+ul {
+    max-width: 600px;
+    margin: 20px auto;
+    padding-left: 20px;
+}
+
+ul {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px 25px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+.main-navigation {
+    width: 100%;
+    text-align: center !important;
+}
+
+.main-navigation ul {
+    display: inline-flex !important;
+    justify-content: center !important;
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+}
+
+.main-navigation li {
+    margin: 0 15px !important;
+    float: none !important;
+}
+
+.main-navigation a {
+    text-decoration: none;
+}
