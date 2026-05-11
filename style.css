@@ -1,8 +1,6 @@
 /*
 Theme Name: Nordic Business
 Author: Your Name
-Description: Custom WordPress theme for a small business website.
-Version: 1.0
 */
 
 body {
@@ -25,7 +23,6 @@ body {
     padding: 30px 0;
 }
 
-/* varmistetaan että tekstit on valkoisia */
 .site-header h1,
 .site-header p,
 .site-header a {
